@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Category,Price
+P0001,Milk 250g,Dairy,233.05
+P0002,Milk 500g,Dairy,46.04
+P0003,Milk 1kg,Dairy,130.68
+P0004,Milk 1L,Dairy,131.38
+P0005,Milk 2L,Dairy,30.78
+P0006,Curd 250g,Dairy,139.95
+P0007,Curd 500g,Dairy,182.08
+P0008,Curd 1kg,Dairy,153.85
+P0009,Curd 1L,Dairy,81.9
+P0010,Curd 2L,Dairy,28.67
+P0011,Butter 250g,Dairy,212.87
+P0012,Butter 500g,Dairy,68.34
+P0013,Butter 1kg,Dairy,90.74
+P0014,Butter 1L,Dairy,94.81
+P0015,Butter 2L,Dairy,124.35
+P0016,Cheese 250g,Dairy,95.16
+P0017,Cheese 500g,Dairy,95.39
+P0018,Cheese 1kg,Dairy,44.66
+P0019,Cheese 1L,Dairy,187.65
+P0020,Cheese 2L,Dairy,104.21
+P0021,Paneer 250g,Dairy,223.8
+P0022,Paneer 500g,Dairy,208.03
+P0023,Paneer 1kg,Dairy,129.45
+P0024,Paneer 1L,Dairy,214.55
+P0025,Paneer 2L,Dairy,140.64
+P0026,Ghee 250g,Dairy,74.77
+P0027,Ghee 500g,Dairy,118.04
+P0028,Ghee 1kg,Dairy,215.86
+P0029,Ghee 1L,Dairy,30.53
+P0030,Ghee 2L,Dairy,240.75
+P0031,Cream 250g,Dairy,81.12
+P0032,Cream 500g,Dairy,214.72
+P0033,Cream 1kg,Dairy,180.34
+P0034,Cream 1L,Dairy,167.96
+P0035,Cream 2L,Dairy,45.09
+P0036,Yogurt 250g,Dairy,238.59
+P0037,Yogurt 500g,Dairy,202.26
+P0038,Yogurt 1kg,Dairy,28.09
+P0039,Yogurt 1L,Dairy,101.39
+P0040,Yogurt 2L,Dairy,125.03
+P0041,Buttermilk 250g,Dairy,161.62
+P0042,Buttermilk 500g,Dairy,238.03
+P0043,Buttermilk 1kg,Dairy,48.06
+P0044,Buttermilk 1L,Dairy,156.1
+P0045,Buttermilk 2L,Dairy,128.76
+P0046,Lassi 250g,Dairy,33.83
+P0047,Lassi 500g,Dairy,188.48
+P0048,Lassi 1kg,Dairy,50.28
+P0049,Lassi 1L,Dairy,129.94
+P0050,Lassi 2L,Dairy,82.49
+P0051,Apple 250g,Fruits,65.04
+P0052,Apple 500g,Fruits,258.07
+P0053,Apple 1kg,Fruits,172.23
+P0054,Apple 1L,Fruits,261.24
+P0055,Apple 2L,Fruits,124.05
+P0056,Banana 250g,Fruits,73.95
+P0057,Banana 500g,Fruits,66.95
+P0058,Banana 1kg,Fruits,119.34
+P0059,Banana 1L,Fruits,248.46
+P0060,Banana 2L,Fruits,248.54
+P0061,Orange 250g,Fruits,145.6
+P0062,Orange 500g,Fruits,45.76
+P0063,Orange 1kg,Fruits,117.6
+P0064,Orange 1L,Fruits,238.69
+P0065,Orange 2L,Fruits,166.74
+P0066,Mango 250g,Fruits,243.92
+P0067,Mango 500g,Fruits,151.44
+P0068,Mango 1kg,Fruits,149.39
+P0069,Mango 1L,Fruits,110.64
+P0070,Mango 2L,Fruits,75.25
+P0071,Grapes 250g,Fruits,163.03
+P0072,Grapes 500g,Fruits,121.23
+P0073,Grapes 1kg,Fruits,121.07
+P0074,Grapes 1L,Fruits,230.02
+P0075,Grapes 2L,Fruits,210.71
+P0076,Papaya 250g,Fruits,176.16
+P0077,Papaya 500g,Fruits,121.67
+P0078,Papaya 1kg,Fruits,188.85
+P0079,Papaya 1L,Fruits,290.42
+P0080,Papaya 2L,Fruits,245.08
+P0081,Watermelon 250g,Fruits,115.68
+P0082,Watermelon 500g,Fruits,222.42
+P0083,Watermelon 1kg,Fruits,195.68
+P0084,Watermelon 1L,Fruits,78.0
+P0085,Watermelon 2L,Fruits,64.8
+P0086,Pomegranate 250g,Fruits,288.66
+P0087,Pomegranate 500g,Fruits,275.83
+P0088,Pomegranate 1kg,Fruits,291.26
+P0089,Pomegranate 1L,Fruits,249.35
+P0090,Pomegranate 2L,Fruits,145.59
+P0091,Guava 250g,Fruits,119.72
+P0092,Guava 500g,Fruits,66.75
+P0093,Guava 1kg,Fruits,259.77
+P0094,Guava 1L,Fruits,268.27
+P0095,Guava 2L,Fruits,41.58
+P0096,Kiwi 250g,Fruits,246.44
+P0097,Kiwi 500g,Fruits,130.58
+P0098,Kiwi 1kg,Fruits,91.98
+P0099,Kiwi 1L,Fruits,204.78
+P0100,Kiwi 2L,Fruits,92.66
+P0101,Potato 250g,Vegetables,173.15
+P0102,Potato 500g,Vegetables,36.64
+P0103,Potato 1kg,Vegetables,159.77
+P0104,Potato 1L,Vegetables,160.71
+P0105,Potato 2L,Vegetables,151.47
+P0106,Tomato 250g,Vegetables,146.89
+P0107,Tomato 500g,Vegetables,158.3
+P0108,Tomato 1kg,Vegetables,26.43
+P0109,Tomato 1L,Vegetables,15.92
+P0110,Tomato 2L,Vegetables,71.09
+P0111,Onion 250g,Vegetables,20.58
+P0112,Onion 500g,Vegetables,48.68
+P0113,Onion 1kg,Vegetables,119.45
+P0114,Onion 1L,Vegetables,106.67
+P0115,Onion 2L,Vegetables,45.05
+P0116,Carrot 250g,Vegetables,31.56
+P0117,Carrot 500g,Vegetables,65.04
+P0118,Carrot 1kg,Vegetables,155.44
+P0119,Carrot 1L,Vegetables,101.59
+P0120,Carrot 2L,Vegetables,78.21
+P0121,Beans 250g,Vegetables,111.76
+P0122,Beans 500g,Vegetables,179.19
+P0123,Beans 1kg,Vegetables,95.95
+P0124,Beans 1L,Vegetables,97.43
+P0125,Beans 2L,Vegetables,155.31
+P0126,Spinach 250g,Vegetables,178.43
+P0127,Spinach 500g,Vegetables,51.64
+P0128,Spinach 1kg,Vegetables,89.09
+P0129,Spinach 1L,Vegetables,120.16
+P0130,Spinach 2L,Vegetables,87.78
+P0131,Cauliflower 250g,Vegetables,171.66
+P0132,Cauliflower 500g,Vegetables,121.12
+P0133,Cauliflower 1kg,Vegetables,39.7
+P0134,Cauliflower 1L,Vegetables,16.05
+P0135,Cauliflower 2L,Vegetables,75.44
+P0136,Cabbage 250g,Vegetables,100.03
+P0137,Cabbage 500g,Vegetables,136.89
+P0138,Cabbage 1kg,Vegetables,42.67
+P0139,Cabbage 1L,Vegetables,75.86
+P0140,Cabbage 2L,Vegetables,49.51
+P0141,Capsicum 250g,Vegetables,173.18
+P0142,Capsicum 500g,Vegetables,101.76
+P0143,Capsicum 1kg,Vegetables,147.89
+P0144,Capsicum 1L,Vegetables,43.52
+P0145,Capsicum 2L,Vegetables,104.66
+P0146,Peas 250g,Vegetables,149.7
+P0147,Peas 500g,Vegetables,136.61
+P0148,Peas 1kg,Vegetables,46.42
+P0149,Peas 1L,Vegetables,25.38
+P0150,Peas 2L,Vegetables,48.03
+P0151,Bread 250g,Bakery,57.22
+P0152,Bread 500g,Bakery,214.26
+P0153,Bread 1kg,Bakery,26.59
+P0154,Bread 1L,Bakery,93.6
+P0155,Bread 2L,Bakery,45.84
+P0156,Bun 250g,Bakery,109.86
+P0157,Bun 500g,Bakery,26.83
+P0158,Bun 1kg,Bakery,45.22
+P0159,Bun 1L,Bakery,80.07
+P0160,Bun 2L,Bakery,84.04
+P0161,Cake 250g,Bakery,61.03
+P0162,Cake 500g,Bakery,186.45
+P0163,Cake 1kg,Bakery,129.22
+P0164,Cake 1L,Bakery,30.45
+P0165,Cake 2L,Bakery,62.14
+P0166,Cookies 250g,Bakery,131.12
+P0167,Cookies 500g,Bakery,141.7
+P0168,Cookies 1kg,Bakery,44.6
+P0169,Cookies 1L,Bakery,127.61
+P0170,Cookies 2L,Bakery,202.06
+P0171,Croissant 250g,Bakery,227.47
+P0172,Croissant 500g,Bakery,133.02
+P0173,Croissant 1kg,Bakery,97.19
+P0174,Croissant 1L,Bakery,193.04
+P0175,Croissant 2L,Bakery,106.72
+P0176,Muffin 250g,Bakery,166.24
+P0177,Muffin 500g,Bakery,133.86
+P0178,Muffin 1kg,Bakery,110.25
+P0179,Muffin 1L,Bakery,219.12
+P0180,Muffin 2L,Bakery,236.98
+P0181,Rusk 250g,Bakery,98.22
+P0182,Rusk 500g,Bakery,164.19
+P0183,Rusk 1kg,Bakery,139.96
+P0184,Rusk 1L,Bakery,199.49
+P0185,Rusk 2L,Bakery,175.7
+P0186,Pizza Base 250g,Bakery,127.05
+P0187,Pizza Base 500g,Bakery,227.42
+P0188,Pizza Base 1kg,Bakery,149.6
+P0189,Pizza Base 1L,Bakery,189.15
+P0190,Pizza Base 2L,Bakery,113.31
+P0191,Pav 250g,Bakery,148.61
+P0192,Pav 500g,Bakery,65.87
+P0193,Pav 1kg,Bakery,123.9
+P0194,Pav 1L,Bakery,52.21
+P0195,Pav 2L,Bakery,130.47
+P0196,Donut 250g,Bakery,39.25
+P0197,Donut 500g,Bakery,179.68
+P0198,Donut 1kg,Bakery,69.62
+P0199,Donut 1L,Bakery,202.12
+P0200,Donut 2L,Bakery,188.87
+P0201,Chips 250g,Snacks,185.9
+P0202,Chips 500g,Snacks,134.53
+P0203,Chips 1kg,Snacks,193.66
+P0204,Chips 1L,Snacks,191.77
+P0205,Chips 2L,Snacks,185.96
+P0206,Namkeen 250g,Snacks,71.91
+P0207,Namkeen 500g,Snacks,42.78
+P0208,Namkeen 1kg,Snacks,119.56
+P0209,Namkeen 1L,Snacks,117.71
+P0210,Namkeen 2L,Snacks,126.81
+P0211,Popcorn 250g,Snacks,150.79
+P0212,Popcorn 500g,Snacks,177.5
+P0213,Popcorn 1kg,Snacks,191.51
+P0214,Popcorn 1L,Snacks,149.23
+P0215,Popcorn 2L,Snacks,161.89
+P0216,Biscuits 250g,Snacks,134.88
+P0217,Biscuits 500g,Snacks,121.18
+P0218,Biscuits 1kg,Snacks,131.67
+P0219,Biscuits 1L,Snacks,54.89
+P0220,Biscuits 2L,Snacks,114.63
+P0221,Chocolate 250g,Snacks,54.93
+P0222,Chocolate 500g,Snacks,41.65
+P0223,Chocolate 1kg,Snacks,134.13
+P0224,Chocolate 1L,Snacks,143.47
+P0225,Chocolate 2L,Snacks,56.46
+P0226,Noodles 250g,Snacks,119.74
+P0227,Noodles 500g,Snacks,179.96
+P0228,Noodles 1kg,Snacks,48.61
+P0229,Noodles 1L,Snacks,115.63
+P0230,Noodles 2L,Snacks,68.53
+P0231,Chips Mix 250g,Snacks,89.4
+P0232,Chips Mix 500g,Snacks,102.93
+P0233,Chips Mix 1kg,Snacks,132.48
+P0234,Chips Mix 1L,Snacks,150.05
+P0235,Chips Mix 2L,Snacks,177.68
+P0236,Peanuts 250g,Snacks,51.58
+P0237,Peanuts 500g,Snacks,163.57
+P0238,Peanuts 1kg,Snacks,65.07
+P0239,Peanuts 1L,Snacks,188.96
+P0240,Peanuts 2L,Snacks,118.5
+P0241,Crackers 250g,Snacks,59.6
+P0242,Crackers 500g,Snacks,58.24
+P0243,Crackers 1kg,Snacks,164.05
+P0244,Crackers 1L,Snacks,157.24
+P0245,Crackers 2L,Snacks,126.13
+P0246,Granola 250g,Snacks,147.76
+P0247,Granola 500g,Snacks,44.29
+P0248,Granola 1kg,Snacks,94.9
+P0249,Granola 1L,Snacks,166.73
+P0250,Granola 2L,Snacks,173.52
+P0251,Orange Juice 250g,Beverages,87.4
+P0252,Orange Juice 500g,Beverages,45.82
+P0253,Orange Juice 1kg,Beverages,43.76
+P0254,Orange Juice 1L,Beverages,26.53
+P0255,Orange Juice 2L,Beverages,24.15
+P0256,Apple Juice 250g,Beverages,55.67
+P0257,Apple Juice 500g,Beverages,163.68
+P0258,Apple Juice 1kg,Beverages,92.3
+P0259,Apple Juice 1L,Beverages,101.96
+P0260,Apple Juice 2L,Beverages,97.12
+P0261,Coffee 250g,Beverages,33.56
+P0262,Coffee 500g,Beverages,95.9
+P0263,Coffee 1kg,Beverages,162.74
+P0264,Coffee 1L,Beverages,68.93
+P0265,Coffee 2L,Beverages,110.63
+P0266,Tea 250g,Beverages,107.12
+P0267,Tea 500g,Beverages,165.97
+P0268,Tea 1kg,Beverages,55.1
+P0269,Tea 1L,Beverages,39.62
+P0270,Tea 2L,Beverages,149.03
+P0271,Green Tea 250g,Beverages,139.2
+P0272,Green Tea 500g,Beverages,31.26
+P0273,Green Tea 1kg,Beverages,145.88
+P0274,Green Tea 1L,Beverages,80.53
+P0275,Green Tea 2L,Beverages,145.45
+P0276,Soft Drink 250g,Beverages,157.39
+P0277,Soft Drink 500g,Beverages,105.42
+P0278,Soft Drink 1kg,Beverages,43.59
+P0279,Soft Drink 1L,Beverages,160.76
+P0280,Soft Drink 2L,Beverages,58.78
+P0281,Energy Drink 250g,Beverages,106.44
+P0282,Energy Drink 500g,Beverages,115.09
+P0283,Energy Drink 1kg,Beverages,170.05
+P0284,Energy Drink 1L,Beverages,161.0
+P0285,Energy Drink 2L,Beverages,100.57
+P0286,Coconut Water 250g,Beverages,98.48
+P0287,Coconut Water 500g,Beverages,108.87
+P0288,Coconut Water 1kg,Beverages,72.64
+P0289,Coconut Water 1L,Beverages,49.75
+P0290,Coconut Water 2L,Beverages,137.1
+P0291,Mineral Water 250g,Beverages,131.32
+P0292,Mineral Water 500g,Beverages,76.41
+P0293,Mineral Water 1kg,Beverages,99.87
+P0294,Mineral Water 1L,Beverages,45.47
+P0295,Mineral Water 2L,Beverages,120.18
+P0296,Milkshake 250g,Beverages,80.07
+P0297,Milkshake 500g,Beverages,25.05
+P0298,Milkshake 1kg,Beverages,153.25
+P0299,Milkshake 1L,Beverages,138.85
+P0300,Milkshake 2L,Beverages,179.6
+P0301,Rice 250g,Staples,274.78
+P0302,Rice 500g,Staples,90.65
+P0303,Rice 1kg,Staples,115.39
+P0304,Rice 1L,Staples,123.18
+P0305,Rice 2L,Staples,324.83
+P0306,Wheat Flour 250g,Staples,234.76
+P0307,Wheat Flour 500g,Staples,289.77
+P0308,Wheat Flour 1kg,Staples,302.94
+P0309,Wheat Flour 1L,Staples,211.5
+P0310,Wheat Flour 2L,Staples,60.58
+P0311,Sugar 250g,Staples,46.58
+P0312,Sugar 500g,Staples,296.43
+P0313,Sugar 1kg,Staples,77.98
+P0314,Sugar 1L,Staples,93.27
+P0315,Sugar 2L,Staples,261.59
+P0316,Salt 250g,Staples,317.03
+P0317,Salt 500g,Staples,306.97
+P0318,Salt 1kg,Staples,32.42
+P0319,Salt 1L,Staples,73.49
+P0320,Salt 2L,Staples,212.59
+P0321,Dal 250g,Staples,278.25
+P0322,Dal 500g,Staples,262.17
+P0323,Dal 1kg,Staples,215.74
+P0324,Dal 1L,Staples,138.18
+P0325,Dal 2L,Staples,32.81
+P0326,Oats 250g,Staples,123.41
+P0327,Oats 500g,Staples,180.34
+P0328,Oats 1kg,Staples,237.47
+P0329,Oats 1L,Staples,263.85
+P0330,Oats 2L,Staples,87.68
+P0331,Poha 250g,Staples,223.93
+P0332,Poha 500g,Staples,88.81
+P0333,Poha 1kg,Staples,26.6
+P0334,Poha 1L,Staples,160.06
+P0335,Poha 2L,Staples,177.78
+P0336,Semolina 250g,Staples,93.39
+P0337,Semolina 500g,Staples,217.88
+P0338,Semolina 1kg,Staples,55.2
+P0339,Semolina 1L,Staples,339.41
+P0340,Semolina 2L,Staples,72.18
+P0341,Besan 250g,Staples,40.74
+P0342,Besan 500g,Staples,74.05
+P0343,Besan 1kg,Staples,74.33
+P0344,Besan 1L,Staples,92.35
+P0345,Besan 2L,Staples,63.38
+P0346,Cooking Oil 250g,Staples,248.21
+P0347,Cooking Oil 500g,Staples,252.63
+P0348,Cooking Oil 1kg,Staples,174.61
+P0349,Cooking Oil 1L,Staples,176.63
+P0350,Cooking Oil 2L,Staples,239.56
+P0351,Shampoo 250g,Personal Care,55.15
+P0352,Shampoo 500g,Personal Care,314.74
+P0353,Shampoo 1kg,Personal Care,380.63
+P0354,Shampoo 1L,Personal Care,71.94
+P0355,Shampoo 2L,Personal Care,82.97
+P0356,Soap 250g,Personal Care,219.27
+P0357,Soap 500g,Personal Care,90.87
+P0358,Soap 1kg,Personal Care,114.93
+P0359,Soap 1L,Personal Care,86.85
+P0360,Soap 2L,Personal Care,369.19
+P0361,Toothpaste 250g,Personal Care,239.85
+P0362,Toothpaste 500g,Personal Care,369.81
+P0363,Toothpaste 1kg,Personal Care,341.01
+P0364,Toothpaste 1L,Personal Care,465.0
+P0365,Toothpaste 2L,Personal Care,387.18
+P0366,Face Wash 250g,Personal Care,468.23
+P0367,Face Wash 500g,Personal Care,123.04
+P0368,Face Wash 1kg,Personal Care,322.8
+P0369,Face Wash 1L,Personal Care,372.95
+P0370,Face Wash 2L,Personal Care,47.4
+P0371,Hand Wash 250g,Personal Care,298.79
+P0372,Hand Wash 500g,Personal Care,232.78
+P0373,Hand Wash 1kg,Personal Care,188.54
+P0374,Hand Wash 1L,Personal Care,281.99
+P0375,Hand Wash 2L,Personal Care,340.36
+P0376,Lotion 250g,Personal Care,244.01
+P0377,Lotion 500g,Personal Care,442.13
+P0378,Lotion 1kg,Personal Care,411.29
+P0379,Lotion 1L,Personal Care,395.02
+P0380,Lotion 2L,Personal Care,78.71
+P0381,Hair Oil 250g,Personal Care,389.25
+P0382,Hair Oil 500g,Personal Care,162.56
+P0383,Hair Oil 1kg,Personal Care,77.22
+P0384,Hair Oil 1L,Personal Care,163.69
+P0385,Hair Oil 2L,Personal Care,401.22
+P0386,Deodorant 250g,Personal Care,351.03
+P0387,Deodorant 500g,Personal Care,323.91
+P0388,Deodorant 1kg,Personal Care,96.09
+P0389,Deodorant 1L,Personal Care,188.46
+P0390,Deodorant 2L,Personal Care,34.11
+P0391,Conditioner 250g,Personal Care,342.51
+P0392,Conditioner 500g,Personal Care,491.53
+P0393,Conditioner 1kg,Personal Care,100.56
+P0394,Conditioner 1L,Personal Care,164.76
+P0395,Conditioner 2L,Personal Care,90.54
+P0396,Body Wash 250g,Personal Care,424.8
+P0397,Body Wash 500g,Personal Care,307.96
+P0398,Body Wash 1kg,Personal Care,359.29
+P0399,Body Wash 1L,Personal Care,202.36
+P0400,Body Wash 2L,Personal Care,484.81
+P0401,Detergent 250g,Household,295.59
+P0402,Detergent 500g,Household,339.87
+P0403,Detergent 1kg,Household,49.76
+P0404,Detergent 1L,Household,303.29
+P0405,Detergent 2L,Household,270.68
+P0406,Dishwash Liquid 250g,Household,327.01
+P0407,Dishwash Liquid 500g,Household,105.48
+P0408,Dishwash Liquid 1kg,Household,275.11
+P0409,Dishwash Liquid 1L,Household,248.58
+P0410,Dishwash Liquid 2L,Household,73.08
+P0411,Floor Cleaner 250g,Household,285.46
+P0412,Floor Cleaner 500g,Household,211.21
+P0413,Floor Cleaner 1kg,Household,31.41
+P0414,Floor Cleaner 1L,Household,61.44
+P0415,Floor Cleaner 2L,Household,388.33
+P0416,Toilet Cleaner 250g,Household,69.49
+P0417,Toilet Cleaner 500g,Household,128.3
+P0418,Toilet Cleaner 1kg,Household,183.95
+P0419,Toilet Cleaner 1L,Household,159.63
+P0420,Toilet Cleaner 2L,Household,147.49
+P0421,Tissue 250g,Household,162.51
+P0422,Tissue 500g,Household,140.1
+P0423,Tissue 1kg,Household,371.51
+P0424,Tissue 1L,Household,104.5
+P0425,Tissue 2L,Household,35.14
+P0426,Garbage Bags 250g,Household,378.07
+P0427,Garbage Bags 500g,Household,358.04
+P0428,Garbage Bags 1kg,Household,316.95
+P0429,Garbage Bags 1L,Household,34.62
+P0430,Garbage Bags 2L,Household,396.29
+P0431,Scrub Pad 250g,Household,373.82
+P0432,Scrub Pad 500g,Household,183.42
+P0433,Scrub Pad 1kg,Household,160.68
+P0434,Scrub Pad 1L,Household,85.73
+P0435,Scrub Pad 2L,Household,111.55
+P0436,Room Freshener 250g,Household,210.57
+P0437,Room Freshener 500g,Household,47.62
+P0438,Room Freshener 1kg,Household,249.65
+P0439,Room Freshener 1L,Household,48.07
+P0440,Room Freshener 2L,Household,294.57
+P0441,Disinfectant 250g,Household,386.5
+P0442,Disinfectant 500g,Household,186.71
+P0443,Disinfectant 1kg,Household,348.24
+P0444,Disinfectant 1L,Household,33.39
+P0445,Disinfectant 2L,Household,110.58
+P0446,Mop 250g,Household,72.43
+P0447,Mop 500g,Household,130.52
+P0448,Mop 1kg,Household,268.79
+P0449,Mop 1L,Household,362.92
+P0450,Mop 2L,Household,153.4
+P0451,Frozen Peas 250g,Frozen Foods,128.32
+P0452,Frozen Peas 500g,Frozen Foods,309.22
+P0453,Frozen Peas 1kg,Frozen Foods,298.33
+P0454,Frozen Peas 1L,Frozen Foods,255.33
+P0455,Frozen Peas 2L,Frozen Foods,242.61
+P0456,French Fries 250g,Frozen Foods,116.55
+P0457,French Fries 500g,Frozen Foods,263.1
+P0458,French Fries 1kg,Frozen Foods,135.64
+P0459,French Fries 1L,Frozen Foods,124.91
+P0460,French Fries 2L,Frozen Foods,87.41
+P0461,Ice Cream 250g,Frozen Foods,234.84
+P0462,Ice Cream 500g,Frozen Foods,322.39
+P0463,Ice Cream 1kg,Frozen Foods,171.66
+P0464,Ice Cream 1L,Frozen Foods,198.92
+P0465,Ice Cream 2L,Frozen Foods,324.26
+P0466,Frozen Corn 250g,Frozen Foods,241.95
+P0467,Frozen Corn 500g,Frozen Foods,160.57
+P0468,Frozen Corn 1kg,Frozen Foods,317.91
+P0469,Frozen Corn 1L,Frozen Foods,142.48
+P0470,Frozen Corn 2L,Frozen Foods,69.46
+P0471,Frozen Paratha 250g,Frozen Foods,182.84
+P0472,Frozen Paratha 500g,Frozen Foods,253.12
+P0473,Frozen Paratha 1kg,Frozen Foods,349.41
+P0474,Frozen Paratha 1L,Frozen Foods,161.59
+P0475,Frozen Paratha 2L,Frozen Foods,177.55
+P0476,Frozen Nuggets 250g,Frozen Foods,101.74
+P0477,Frozen Nuggets 500g,Frozen Foods,123.83
+P0478,Frozen Nuggets 1kg,Frozen Foods,193.87
+P0479,Frozen Nuggets 1L,Frozen Foods,81.93
+P0480,Frozen Nuggets 2L,Frozen Foods,301.03
+P0481,Frozen Momos 250g,Frozen Foods,125.33
+P0482,Frozen Momos 500g,Frozen Foods,180.26
+P0483,Frozen Momos 1kg,Frozen Foods,83.17
+P0484,Frozen Momos 1L,Frozen Foods,216.48
+P0485,Frozen Momos 2L,Frozen Foods,280.75
+P0486,Frozen Pizza 250g,Frozen Foods,289.18
+P0487,Frozen Pizza 500g,Frozen Foods,204.25
+P0488,Frozen Pizza 1kg,Frozen Foods,61.62
+P0489,Frozen Pizza 1L,Frozen Foods,57.99
+P0490,Frozen Pizza 2L,Frozen Foods,323.44
+P0491,Frozen Berries 250g,Frozen Foods,287.76
+P0492,Frozen Berries 500g,Frozen Foods,216.15
+P0493,Frozen Berries 1kg,Frozen Foods,80.11
+P0494,Frozen Berries 1L,Frozen Foods,169.59
+P0495,Frozen Berries 2L,Frozen Foods,279.03
+P0496,Frozen Vegetables 250g,Frozen Foods,76.99
+P0497,Frozen Vegetables 500g,Frozen Foods,98.56
+P0498,Frozen Vegetables 1kg,Frozen Foods,204.88
+P0499,Frozen Vegetables 1L,Frozen Foods,213.31
+P0500,Frozen Vegetables 2L,Frozen Foods,205.06

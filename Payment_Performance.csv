@@ -1,0 +1,5 @@
+Payment_Method,Total_Orders,Total_Revenue,Average_Order_Value,Revenue_Share_Percentage
+UPI,5055,3694361.08,730.83,25.56
+Cash,5033,3628784.57,721.0,25.11
+Debit Card,4963,3574862.68,720.3,24.74
+Credit Card,4949,3553421.81,718.01,24.59

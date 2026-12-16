@@ -1,0 +1,4 @@
+Order_Status,Total_Orders,Total_Revenue,Order_Percentage
+Cancelled,950,693945.36,4.75
+Delayed,3069,2207664.24,15.34
+Delivered,15981,11549820.54,79.9
