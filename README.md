@@ -33,3 +33,13 @@ The project analyzes orders, customers, products, sales performance, payment met
 
 ## Author
 Bonagiri Vardhan
+
+
+---
+
+## 📊 Power BI Dashboard Preview
+
+![Quick Commerce Dashboard](Quick_Commerce_Dashboard.png)
+
+[Download Power BI Dashboard (.pbix)](Quick-commerce-Business-Intelligence.pbix)
+
